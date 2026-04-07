@@ -1,0 +1,10 @@
+scenario,mechanism,mechanism_label,schedule_kind,space,density,public_goods,utility,price,quantity,unconstrained_quantity,cap,cap_gap,cap_binds,supply_intercept,supply_slope
+baseline,headline,headline,linear,2.31,0.4329,0.81,1.441467,204.0,20.0,34.259259,20.0,14.259259,True,55.0,3.6
+baseline,cap_shift,cap shift only,linear,2.31,0.4329,0.81,1.441467,204.0,20.0,34.259259,20.0,14.259259,True,55.0,3.6
+baseline,elasticity_shift,elasticity shift only,linear,2.31,0.4329,0.81,1.441467,204.0,20.0,34.259259,20.0,14.259259,True,55.0,3.6
+moderate,headline,headline,convex,1.660032,0.602398,1.564506,1.616344,160.8,44.0,46.25,44.0,2.25,True,55.0,2.2
+moderate,cap_shift,cap shift only,convex,1.660032,0.602398,1.564506,1.616344,178.333333,34.259259,34.259259,44.0,-9.740741,False,55.0,3.6
+moderate,elasticity_shift,elasticity shift only,convex,1.660032,0.602398,1.564506,1.616344,204.0,20.0,46.25,20.0,26.25,True,55.0,2.2
+aggressive,headline,headline,saturating,1.50418,0.664814,2.208893,1.788107,132.580645,59.677419,59.677419,90.0,-30.322581,False,55.0,1.3
+aggressive,cap_shift,cap shift only,saturating,1.50418,0.664814,2.208893,1.788107,178.333333,34.259259,34.259259,90.0,-55.740741,False,55.0,3.6
+aggressive,elasticity_shift,elasticity shift only,saturating,1.50418,0.664814,2.208893,1.788107,204.0,20.0,59.677419,20.0,39.677419,True,55.0,1.3
